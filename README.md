@@ -79,8 +79,8 @@ ollama pull deepseek-r1:8b
 ### **3. Clone Repository**
 
 ```bash
-git clone https://github.com/username/ai-mac-voice-assistant
-cd ai-mac-voice-assistant
+git clone https://github.com/VhalennnG/AI-Assistant
+cd ai-assistant
 ```
 
 ### **4. Buat Virtual Environment**
